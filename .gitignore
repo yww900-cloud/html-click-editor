@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+npm-debug.log*
+*.backup-*.html
+*.edited.html
+dist/
+web-ext-artifacts/
+docs/superpowers/

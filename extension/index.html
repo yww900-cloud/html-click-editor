@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HTML Click Editor</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="toolbar">
+      <div class="brand">
+        <strong>HTML Click Editor</strong>
+        <span id="fileName">未打开文件</span>
+      </div>
+      <div class="actions">
+        <label class="button primary">
+          打开 HTML
+          <input id="fileInput" type="file" accept=".html,.htm,text/html">
+        </label>
+        <button id="undoButton" type="button" disabled>撤销</button>
+        <button id="exportButton" type="button" disabled>导出 HTML</button>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <section class="sidebar" aria-label="编辑状态">
+        <div class="metric">
+          <span class="metricLabel">已修改</span>
+          <strong id="changeCount">0</strong>
+        </div>
+        <div class="hint">
+          <p>鼠标移到文字上会出现虚线框。点击文字后直接输入，失焦或按 Enter 保存当前文字，按 Esc 取消。</p>
+          <p>导出时只替换被修改的文本内容，原 HTML 的标签、属性和样式不会被整体重写。</p>
+        </div>
+      </section>
+
+      <section class="previewShell" aria-label="HTML 预览">
+        <iframe
+          id="previewFrame"
+          title="HTML preview"
+          sandbox="allow-same-origin"
+        ></iframe>
+        <div id="emptyState" class="emptyState">
+          选择一个 HTML 文件后开始预览和编辑。
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

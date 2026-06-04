@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "HTML Click Editor",
+  "description": "Preview local HTML files and edit visible text directly.",
+  "version": "0.1.0",
+  "icons": {
+    "16": "extension/icons/icon-16.png",
+    "32": "extension/icons/icon-32.png",
+    "48": "extension/icons/icon-48.png",
+    "128": "extension/icons/icon-128.png"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "file://*/*"
+  ],
+  "action": {
+    "default_title": "HTML Click Editor",
+    "default_icon": {
+      "16": "extension/icons/icon-16.png",
+      "32": "extension/icons/icon-32.png",
+      "48": "extension/icons/icon-48.png",
+      "128": "extension/icons/icon-128.png"
+    }
+  },
+  "background": {
+    "service_worker": "extension/background.js"
+  },
+  "options_page": "extension/index.html"
+}

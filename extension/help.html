@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HTML Click Editor 使用提示</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        background: #f6f8fb;
+        color: #1f2937;
+      }
+
+      body {
+        margin: 0;
+      }
+
+      main {
+        background: #ffffff;
+        border: 1px solid #dde5ef;
+        border-radius: 8px;
+        margin: 48px auto;
+        max-width: 760px;
+        padding: 28px;
+      }
+
+      h1 {
+        font-size: 22px;
+        margin: 0 0 12px;
+      }
+
+      .message {
+        background: #fff4e5;
+        border: 1px solid #ffd59b;
+        border-radius: 6px;
+        margin: 18px 0;
+        padding: 12px 14px;
+      }
+
+      ol {
+        line-height: 1.8;
+        padding-left: 24px;
+      }
+
+      code {
+        background: #eef2f7;
+        border-radius: 4px;
+        padding: 2px 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>HTML Click Editor 还没有注入到页面</h1>
+      <div id="message" class="message"></div>
+
+      <ol>
+        <li>打开 <code>chrome://extensions/</code>。</li>
+        <li>找到 <strong>HTML Click Editor</strong>，点击“详情”。</li>
+        <li>打开 <strong>允许访问文件网址</strong>。</li>
+        <li>回到你的 <code>file:///...xxx.html</code> 文档页面。</li>
+        <li>刷新这个 HTML 页面。</li>
+        <li>再点击插件图标。</li>
+      </ol>
+
+      <p>不要在 <code>chrome://extensions</code>、扩展详情页、报错详情页或 Chrome 设置页点击插件；这些页面 Chrome 不允许注入。</p>
+    </main>
+
+    <script src="help.js"></script>
+  </body>
+</html>

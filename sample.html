@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <title>HTML Click Editor 示例</title>
+    <style>
+      body {
+        color: #253041;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        line-height: 1.75;
+        margin: 48px auto;
+        max-width: 760px;
+      }
+
+      h1 {
+        color: #162133;
+      }
+
+      code {
+        background: #edf2f7;
+        border-radius: 4px;
+        padding: 2px 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <article>
+      <h1>HTML 文档修改器示列</h1>
+      <p>这是一份用于测试的 HTML 文档。你可以点击这段文字，直接修改里面的错别子。</p>
+      <p>编辑器会尽量只替换文字节点，不会重写这份 HTML 的标签结构、属性或者样式。</p>
+      <p>代码片段也可以修改文字，例如 <code>const label = "示列";</code>。</p>
+      <figure>
+        <img
+          alt="示列图片"
+          title="帐户流程图"
+          src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='120'%3E%3Crect width='520' height='120' fill='%23eef6ff'/%3E%3Ctext x='32' y='68' font-size='26' fill='%2324527a'%3E%E5%9B%BE%E7%89%87%E5%85%83%E6%95%B0%E6%8D%AE%E7%A4%BA%E4%BE%8B%3C/text%3E%3C/svg%3E"
+        >
+        <figcaption>这是一张带有 figcaption 的示列图片。</figcaption>
+      </figure>
+      <pre><code>const accountLabel = "帐户";
+const exampleLabel = "示列";</code></pre>
+      <svg viewBox="0 0 520 120" role="img" aria-label="SVG 文字示例">
+        <rect x="8" y="8" width="504" height="104" rx="12" fill="#eef6ff" stroke="#9cc5f2"></rect>
+        <text x="32" y="52" fill="#24527a" font-size="22" font-weight="700">SVG 标题示列</text>
+        <text x="32" y="84" fill="#486174" font-size="16">
+          <tspan>这里的 SVG 文字也应该可以点击修改。</tspan>
+        </text>
+      </svg>
+      <script>
+        console.log("This script text should not become editable.");
+      </script>
+    </article>
+  </body>
+</html>
